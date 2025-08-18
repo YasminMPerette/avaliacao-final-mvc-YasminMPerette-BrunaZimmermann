@@ -2,11 +2,11 @@
    
 Escolhemos o MVC
 
-Model: Tarefa, Prioridade, TarefaRepository, TarefaFactory
+* Model: Tarefa, Prioridade, TarefaRepository, TarefaFactory
 
-View: ConsoleView com prints e inputs no console
+* View: ConsoleView com prints e inputs no console
 
-Controller: TaskController coordena regras de negócio
+* Controller: TaskController coordena regras de negócio
 
 == Quais padrões foram aplicados (explicar onde e por quê)
     
