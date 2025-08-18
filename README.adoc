@@ -1,4 +1,4 @@
-1. Qual arquitetura foi escolhida (MVC, MVP ou MVVM):
+== Qual arquitetura foi escolhida (MVC, MVP ou MVVM):
    
 Escolhemos o MVC
 
@@ -8,7 +8,7 @@ View: ConsoleView com prints e inputs no console
 
 Controller: TaskController coordena regras de negócio
 
-2. Quais padrões foram aplicados (explicar onde e por quê)
+== Quais padrões foram aplicados (explicar onde e por quê)
     
 Padrões aplicados:
    
@@ -18,7 +18,7 @@ Padrões aplicados:
    
    *  Comportamental — Command: Command mapeia opções do menu para ações executáveis como: criar, listar, marcar concluída.
 
-Funcionalidades obrigatórias implementadas:
+== Funcionalidades obrigatórias implementadas:
 
     * Criar tarefas com título, descrição, prazo, prioridade
     
@@ -30,7 +30,7 @@ Funcionalidades obrigatórias implementadas:
     
     * Filtrar por prioridade (BAIXA, MEDIA, ALTA)
     
-Validações: 
+== Validações: 
 
     * Título obrigatório
     
